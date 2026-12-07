@@ -24,8 +24,12 @@ public class App extends Application {
     @Override
     public void start(Stage stage) {
         MacroInput protein = new MacroInput("Protein");
+        MacroInput carbs = new MacroInput("Carbs");
+        MacroInput fats = new MacroInput("Fats");
         GridPane gridpane = new GridPane();
         gridpane.add(protein, 0, 1);
+        gridpane.add(carbs, 0, 2);
+        gridpane.add(fats, 0, 3);
 
         Scene scene = new Scene(gridpane, 800, 600);
 
